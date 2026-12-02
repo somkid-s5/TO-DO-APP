@@ -4,7 +4,7 @@
 
 **A lightweight personal task list for the browser**
 
-![To-Do App icon](images/icon_todo.png)
+![To-Do App capability overview](assets/readme/cover.svg)
 
 [Live demo](https://somkid-s5.github.io/TO-DO-APP/)
 
