@@ -4,7 +4,7 @@
 
 **A lightweight personal task list for the browser**
 
-![To-Do App capability overview](assets/readme/cover.svg)
+![To-Do App product cover](assets/readme/cover.svg)
 
 [Live demo](https://somkid-s5.github.io/TO-DO-APP/)
 
@@ -26,7 +26,7 @@ A small frontend learning project for creating, completing and removing personal
 
 ## Product preview
 
-[Open the interactive task list](https://somkid-s5.github.io/TO-DO-APP/). The repository contains application icons rather than full-screen captures.
+[Open the interactive task list](https://somkid-s5.github.io/TO-DO-APP/). The cover and gallery use a live browser capture with synthetic tasks, including a completed item.
 
 
 <!-- readme-gallery:start -->
