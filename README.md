@@ -28,6 +28,18 @@ A small frontend learning project for creating, completing and removing personal
 
 [Open the interactive task list](https://somkid-s5.github.io/TO-DO-APP/). The repository contains application icons rather than full-screen captures.
 
+
+<!-- readme-gallery:start -->
+## Live website screenshots
+
+Captured from the public website by the repository screenshot workflow.
+
+### Task list
+
+![Task list](assets/readme/screenshots/home.png)
+
+<!-- readme-gallery:end -->
+
 ## Tech stack
 
 HTML, CSS, vanilla JavaScript, browser localStorage.
