@@ -16,15 +16,13 @@
 
 ## Overview
 
-Lightweight browser-based task list built with HTML, CSS, and vanilla JavaScript (`localStorage` persistence).
-
-**Live Demo:** [https://somkid-s5.github.io/TO-DO-APP/](https://somkid-s5.github.io/TO-DO-APP/)
+A small frontend learning project for creating, completing and removing personal tasks. All state is stored in the current browser; there is no backend, login or cross-device synchronization.
 
 ## Features
 
 - Add tasks via button click or `Enter` key
 - Mark tasks complete/incomplete and delete tasks
-- Automatic persistence in browser `localStorage`
+- Automatic persistence in browser `localStorage`, including completed status
 
 ## Product preview
 
@@ -41,3 +39,15 @@ Open `index.html` directly in a browser or serve locally with:
 ```bash
 python -m http.server 8080
 ```
+
+Open http://localhost:8080 after starting the server.
+
+## Project structure
+
+- `index.html` — task interface.
+- `script.js` — event handling and local persistence.
+- `styles/` — styling.
+
+## Verification and limitations
+
+Manually check adding a task, marking it complete, reloading the page and deleting it. The existing implementation uses HTML-based input and persistence; sanitize or use text-only rendering before adapting it to untrusted shared data. No automated test suite is included.
