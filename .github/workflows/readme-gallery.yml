@@ -42,7 +42,15 @@ jobs:
                   await page.evaluate(()=>document.fonts.ready);
                   await page.waitForTimeout(1500);
                   const body=await page.locator('body').innerText();
-                  if(body.trim().length<35 || /application error|404: this page could not be found|deployment not found|this deployment is protected/i.test(body)) throw Error('Invalid page');
+                  if(body.trim().length<8 || /application error|404: this page could not be found|deployment not found|this deployment is protected/i.test(body)) throw Error('Invalid page');
+                  await page.locator('#input_todo').waitFor({state:'visible',timeout:10000});
+                  await page.locator('#input_todo').fill('Review infrastructure checklist');
+                  await page.locator('#input_todo').press('Enter');
+                  await page.locator('#input_todo').fill('Document backup recovery');
+                  await page.locator('#input_todo').press('Enter');
+                  await page.locator('#input_todo').fill('Practice Linux lab');
+                  await page.locator('#input_todo').press('Enter');
+                  await page.locator('#list_container li').first().click();
                   await page.screenshot({path:'assets/readme/screenshots/'+name+'.png',animations:'disabled'});
                   gallery+='### '+title+'\n\n!['+title+'](assets/readme/screenshots/'+name+'.png)\n\n';
                   count++;
